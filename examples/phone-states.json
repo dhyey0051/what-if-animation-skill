@@ -1,0 +1,19 @@
+{
+  "scene-text": {"app":"chat","style":"whatsapp","time":"08:42","battery":67,"signal":3,"wifi":true,"name":"Studio · Group","subtitle":"Jo, Mira, 4 others","messages":[{"direction":"in","sender":"Jo","time":"08:40","body":"The rehearsal is still on."},{"direction":"out","sender":"You","time":"08:41","body":"We're on the way.","read":true}]},
+  "scene-attachment": {"app":"chat","style":"whatsapp","time":"08:43","battery":66,"name":"Studio · Group","subtitle":"6 participants","messages":[{"direction":"in","sender":"Mira","kind":"attachment","time":"08:42","title":"REHEARSAL NOTICE","body":"Use entrance B. Bring your printed passes."},{"direction":"out","sender":"You","time":"08:43","body":"Understood.","read":true}]},
+  "voice-note": {"app":"chat","style":"whatsapp","time":"09:20","battery":59,"name":"Jo","subtitle":"online","messages":[{"direction":"in","sender":"Jo","kind":"voice","duration":"0:12","time":"09:20"}]},
+  "native-chat": {"app":"chat","style":"native","time":"08:44","battery":65,"name":"Mira","subtitle":"Messages","messages":[{"direction":"in","sender":"Mira","time":"08:43","body":"Meet at the entrance."}]},
+  "explicit-instagram-dm": {"app":"chat","style":"instagram","time":"11:31","battery":49,"name":"Mira","subtitle":"Active now","messages":[{"direction":"in","sender":"Mira","time":"11:30","body":"That was a great rehearsal."},{"direction":"out","sender":"You","time":"11:31","body":"Thanks!","read":true}]},
+  "call": {"app":"call","style":"whatsapp","time":"08:45","battery":64,"name":"Jo","connected":false},
+  "call-connected": {"app":"call","style":"native","time":"08:46","battery":63,"name":"Studio office","connected":true,"duration":"00:18"},
+  "lock": {"app":"lock","time":"07:20","battery":84,"day":"Friday","noticeTitle":"Calendar","noticeBody":"Rehearsal at 09:00"},
+  "low-battery": {"app":"battery","time":"12:15","battery":4,"charging":false},
+  "charging": {"app":"battery","time":"12:35","battery":27,"charging":true},
+  "notice": {"app":"notice","time":"11:03","battery":42,"title":"Studio notices","body":"Rain warning. Wait inside. Use entrance B.","source":"Studio office","alert":true},
+  "calendar": {"app":"calendar","time":"07:20","battery":83,"day":"SATURDAY","hour":"09:00","title":"Rehearsal","description":"Studio entrance B","detail":"Confirmed · Personal event"},
+  "recording": {"app":"camera","time":"10:12","battery":61,"recording":true,"duration":"00:12"},
+  "storage-full": {"app":"camera","time":"10:14","battery":60,"storageFull":true},
+  "editor": {"app":"editor","time":"12:40","battery":51,"title":"The rehearsal","duration":"00:18 / 01:24","clips":["ARRIVAL","SCENE","EXIT"],"subtitle":"Trim · Audio · Text"},
+  "upload": {"app":"upload","time":"12:43","battery":50,"title":"The rehearsal","subtitle":"Uploads","status":"Saved · Two copies","detail":"Submitted at 12:43"},
+  "video": {"app":"video","time":"12:44","battery":49,"title":"Our rehearsal report","subtitle":"Video","duration":"01:24"}
+}

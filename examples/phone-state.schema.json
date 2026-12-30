@@ -1,0 +1,43 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"Fictional What If screen state",
+  "type":"object",
+  "required":["app","time","battery"],
+  "properties":{
+    "app":{"enum":["lock","chat","call","camera","battery","calendar","notice","editor","upload","video"]},
+    "style":{"enum":["native","whatsapp","instagram"],"default":"native"},
+    "time":{"type":"string","pattern":"^([01][0-9]|2[0-3]):[0-5][0-9]$"},
+    "battery":{"type":"integer","minimum":0,"maximum":100},
+    "signal":{"type":"integer","minimum":0,"maximum":4},
+    "wifi":{"type":"boolean"},
+    "charging":{"type":"boolean"},
+    "name":{"type":"string","minLength":1},
+    "subtitle":{"type":"string"},
+    "dateLabel":{"type":"string"},
+    "messages":{"type":"array","minItems":1,"maxItems":6,"items":{
+      "type":"object","required":["direction","sender","time"],
+      "properties":{"direction":{"enum":["in","out"]},"sender":{"type":"string","minLength":1},"time":{"type":"string","pattern":"^([01][0-9]|2[0-3]):[0-5][0-9]$"},"kind":{"enum":["text","voice","attachment"],"default":"text"},"body":{"type":"string","minLength":1},"title":{"type":"string","minLength":1},"duration":{"type":"string","pattern":"^[0-9]{1,2}:[0-5][0-9]$"},"read":{"type":"boolean"}},
+      "allOf":[
+        {"if":{"properties":{"kind":{"const":"voice"}},"required":["kind"]},"then":{"required":["duration"]}},
+        {"if":{"properties":{"kind":{"const":"attachment"}},"required":["kind"]},"then":{"required":["title","body"]}},
+        {"if":{"anyOf":[{"not":{"required":["kind"]}},{"properties":{"kind":{"const":"text"}},"required":["kind"]}]},"then":{"required":["body"]}}
+      ]
+    }},
+    "title":{"type":"string","minLength":1},"body":{"type":"string","minLength":1},"source":{"type":"string"},"alert":{"type":"boolean"},
+    "day":{"type":"string","minLength":1},"hour":{"type":"string","minLength":1},"description":{"type":"string","minLength":1},"detail":{"type":"string"},
+    "noticeTitle":{"type":"string"},"noticeBody":{"type":"string"},"status":{"type":"string","minLength":1},"duration":{"type":"string"},
+    "connected":{"type":"boolean"},"recording":{"type":"boolean"},"storageFull":{"type":"boolean"},
+    "clips":{"type":"array","minItems":1,"maxItems":4,"items":{"type":"string","minLength":1}}
+  },
+  "allOf":[
+    {"if":{"properties":{"style":{"enum":["whatsapp","instagram"]}},"required":["style"]},"then":{"properties":{"app":{"enum":["chat","call"]}}}},
+    {"if":{"properties":{"app":{"const":"chat"}}},"then":{"required":["name","messages"]}},
+    {"if":{"properties":{"app":{"const":"call"}}},"then":{"required":["name"]}},
+    {"if":{"properties":{"app":{"const":"notice"}}},"then":{"required":["title","body"]}},
+    {"if":{"properties":{"app":{"const":"calendar"}}},"then":{"required":["day","hour","title","description"]}},
+    {"if":{"properties":{"app":{"const":"lock"}}},"then":{"required":["day"]}},
+    {"if":{"properties":{"app":{"enum":["video","editor","upload"]}}},"then":{"required":["title"]}},
+    {"if":{"properties":{"app":{"const":"editor"}}},"then":{"required":["clips"]}},
+    {"if":{"properties":{"app":{"const":"upload"}}},"then":{"required":["status"]}}
+  ]
+}

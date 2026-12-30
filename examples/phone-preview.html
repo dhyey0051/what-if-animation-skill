@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fictional story phone preview</title>
+<style>body{margin:0;font:16px system-ui,sans-serif;background:#202a35;color:#fff;display:grid;place-items:center;min-height:100vh}
+main{width:min(94vw,680px);padding:18px;text-align:center}select{font:inherit;padding:9px 16px;margin:0 0 14px}
+canvas{display:block;width:min(90vw,330px);height:auto;max-height:60vh;object-fit:contain;margin:auto;border:8px solid #111923;border-radius:30px;background:#101820}
+p{color:#c8d7e0;font-size:14px}</style>
+<main><h1>Fictional phone states</h1><label for="choice">Screen state</label><br><select id="choice"></select><canvas id="screen" width="1024" height="2009"></canvas><p id="status"></p><p>Original canvas artwork; no real messages or account connection.</p></main>
+<script type="module">
+import {drawPhoneScreen} from '../assets/phone/phone_ui.js';
+const states=await(await fetch('./phone-states.json')).json();
+const choice=document.querySelector('#choice'),screen=document.querySelector('#screen'),status=document.querySelector('#status');
+for(const k of Object.keys(states)) choice.add(new Option(k,k));
+const draw=key=>{const tex={image:screen,needsUpdate:false},meta=drawPhoneScreen(tex,key,states);if(!tex.needsUpdate)throw Error('Texture did not update');status.textContent=meta.app+' · '+meta.time+' · '+meta.battery+'%';return meta;};
+choice.addEventListener('change',()=>draw(choice.value));draw(choice.value);
+window.demo={states,draw,canvas:screen};
+</script></html>
