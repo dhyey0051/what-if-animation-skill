@@ -1,8 +1,14 @@
-# What If Animation Skill
+# What If Animation Skill — AI-assisted 2.5D storytelling
 
-A practical agent skill for original animated hypothetical stories: **story → cast → acting → world → sound → timed shots → verified render → illustrated packaging**.
+**An agent skill for creating original animated hypothetical stories**, with procedural scene planning, reusable character and performance guidance, frame-accurate shot manifests, dialogue timing, visual quality assurance, and a practical fictional phone renderer.
 
-This is a public-safe edition of a modular production workflow. It includes original written guidance, production templates and an optional original, data-driven fictional mobile-screen renderer. It is not a channel clone, a downloadable film, a model pack or a full 3D animation engine.
+The workflow takes an original idea from **story → cast → acting → world → sound → timed shots → verified render → illustrated packaging**. It is designed for AI coding and creative assistants working with an existing animation engine and authorized assets, with reproducible examples and explicit human review gates.
+
+![Actual completed example: original character reactions and lighting inside a coach](gallery/03-coach-reaction-lighting.jpg)
+
+[Quickstart](#quickstart) · [Production workflow](#production-workflow) · [Verified results](#what-has-been-demonstrated) · [Screenshot gallery](#result-gallery--private-production-example-stills) · [Technical case study](#how-the-12-minute-proof-was-created) · [Tests](#test)
+
+**Try the skill** by giving your assistant [SKILL.md](SKILL.md), providing a premise and available tools, and following the relevant modules. The repository includes original production guidance, a shot manifest validator, a standalone Canvas 2D fictional mobile UI and 17 editable demonstration states. It is not a channel clone, a downloadable film, a model pack or a full 3D animation engine.
 
 ## Quickstart
 
