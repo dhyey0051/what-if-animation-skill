@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "evaluation_policy": "cut_local_hold",
+  "state": "planned",
+  "width": 1280,
+  "height": 720,
+  "native_fps": 24,
+  "delivery_fps": 24,
+  "total_frames": 72,
+  "audio": { "sample_rate": 48000, "sample_count": 144000 },
+  "source_sha256": null,
+  "profile_sha256": null,
+  "shots": [
+    { "id": "C001", "start_frame": 0, "end_frame": 24, "native_samples": 24, "receipt": null },
+    { "id": "C002", "start_frame": 24, "end_frame": 48, "native_samples": 24, "receipt": null },
+    { "id": "C003", "start_frame": 48, "end_frame": 72, "native_samples": 24, "receipt": null }
+  ],
+  "final_receipt": null,
+  "review": {
+    "structural": "not_tested",
+    "visual": "not_tested",
+    "listening": "not_tested"
+  }
+}

@@ -19,6 +19,12 @@ A modular workflow for developing an original hypothetical premise into a verifi
 - Production gates, native render verification and delivery: [production](references/production.md)
 - Authorized reference analysis and evidence limits: [annotation](references/annotation.md)
 
+## Long-form / native production extension (V4)
+
+- [Original long-form story, cast, world and camera](references/long-form-production.md): premise reveal, state/prop continuity, purposeful shot selection and dense physical-action review.
+- [Measured voice, original score and Foley](references/measured-audio.md): frozen speech timing, story-relevant sound, original music and objective versus listening QA.
+- [Native render checkpoints and Blender compatibility](references/native-render.md): version-aware GPU pilot, exact source/profile locks, native versus delivery counts and independent final review. Use the [invented unrendered plan](examples/native-render-contract.json) and [contract validator](scripts/validate_render_contract.py) before large batches.
+
 ## Production order
 
 1. **Premise**: identify protagonist, concrete rule or contradiction, emotional stakes and a standalone resolution. Draft a scene-by-scene script with conversational lines, visible actions, intentions, comedy setup/payoff and callbacks. Ask for approval before expensive production.

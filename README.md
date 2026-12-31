@@ -10,6 +10,17 @@ The workflow takes an original idea from **story → cast → acting → world �
 
 **Try the skill** by giving your assistant [SKILL.md](SKILL.md), providing a premise and available tools, and following the relevant modules. The repository includes original production guidance, a shot manifest validator, a standalone Canvas 2D fictional mobile UI and 17 editable demonstration states. It is not a channel clone, a downloadable film, a model pack or a full 3D animation engine.
 
+## V4 workflow update
+
+The long-form production extension includes a causal beat ledger, visible premise-reveal strategy, differentiated original cast and recurring-set continuity, exact same-view camera/phone clue workflow, measured speech and original sound, and a version-aware native Blender rendering checklist. A new dependency-free render contract separates an unrendered plan, partial receipts, technical completion and actual visual/listening review.
+
+- [Long-form direction](references/long-form-production.md)
+- [Measured voice, original score and effects](references/measured-audio.md)
+- [Native frame checkpoints and GPU pilot](references/native-render.md)
+- [Invented plan](examples/native-render-contract.json), [validator](scripts/validate_render_contract.py) and [changelog](CHANGELOG.md)
+
+These are reusable workflow improvements, not a new finished-movie claim or aesthetic benchmark. Existing original case study, screenshots, phone examples and rights boundary remain intact.
+
 ## Quickstart
 
 ```bash
@@ -248,6 +259,8 @@ This project demonstrates a transferable **production method**, not an automatic
 ```bash
 node --test tests/phone.test.mjs
 python scripts/validate_manifest.py examples/shot-manifest.json
+python scripts/validate_render_contract.py examples/native-render-contract.json
+python -m unittest discover -s tests -p 'test_*.py'
 ```
 
 All 17 canvas screen states were also drawn at 1024×2009 in a real Chromium test, verified as nonblank with zero JavaScript errors. Tests use Node's built-in test runner and Python standard library. The browser demo requires a modern browser with Canvas 2D. External 3D-engine integration depends on your own project.
